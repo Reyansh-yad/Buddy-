@@ -1,0 +1,30 @@
+{
+  "name": "ai-buddy-learning",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.109.2",
+    "@react-three/fiber": "^8.17.5",
+    "framer-motion": "^11.3.19",
+    "lucide-react": "^0.414.0",
+    "next": "^15.5.14",
+    "openai": "^4.56.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.166.1",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^15.5.14",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.7"
+  }
+}
